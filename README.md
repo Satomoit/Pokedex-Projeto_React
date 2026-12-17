@@ -1,4 +1,4 @@
-# 🧾 Pokedex 2025 - Projeto React
+# 🧾 Pokédex 2025 - Projeto React
 
 Aplicação desenvolvida em **React.js**, como atividade acadêmica da disciplina **Seminários II 1/2025** (Ciência da Computação – PUC Minas).
 O projeto simula uma Pokédex interativa, onde os usuários podem visualizar informações sobre diversos Pokémons consumindo dados de uma API pública.
@@ -11,7 +11,7 @@ O projeto simula uma Pokédex interativa, onde os usuários podem visualizar inf
 ## 📌 Status do Projeto
 
 ✅ **Concluído**  
-🛠️ Melhorias futuras podem ser implementadas futuramente.
+🛠️ Melhorias podem ser implementadas futuramente.
 
 ---
 
@@ -27,8 +27,12 @@ O projeto simula uma Pokédex interativa, onde os usuários podem visualizar inf
 
 ### ▶️ Como executar localmente
 
+Pré-requisito: [Node.js](https://nodejs.org/) instalado.
+
 ```bash
-# Baixe os arquivos e execute no VScode
+# Clone o repositório e entre na pasta
+git clone https://github.com/Satomoit/Pokedex-Projeto_React.git
+cd Pokedex-Projeto_React
 
 # Instale as dependências
 npm install
@@ -37,7 +41,9 @@ npm install
 npm run dev
 ```
 
-## 📝 Notas de Desenvolvimento**
+Depois abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
+
+## 📝 Notas de Desenvolvimento
 - **Projeto desenvolvido para fins didáticos.**
 - **Utiliza componentes funcionais e hooks do React.**
 - **Última atualização: 05/06/2025**
